@@ -1,0 +1,23 @@
+# Main MCP Server Requirements
+mcp>=1.20.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.5.0
+httpx>=0.27.1
+python-dotenv>=1.0.0
+
+# Database Microservice
+sqlalchemy>=2.0.23
+pymysql>=1.1.0
+psycopg2-binary>=2.9.9
+
+# API Integration
+requests>=2.31.0
+aiohttp>=3.9.1
+
+# File Operations
+aiofiles>=23.2.1
+
+# Utilities
+python-multipart>=0.0.9
+pydantic-settings>=2.5.2
